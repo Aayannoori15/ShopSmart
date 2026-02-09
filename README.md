@@ -1,0 +1,1 @@
+ShopSmart is a Machine learning model trained on useful data which will help us determine if the customer is going to buy the product or not . Here we have pre processed the data and trained the model on Decision tree. not only did we just simply train the model but improvised the model using pre pruning and post pruning.Hope you guys like it.
